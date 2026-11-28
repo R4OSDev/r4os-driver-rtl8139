@@ -3,12 +3,7 @@
     .version = "0.1.1",
     .fingerprint = 0xb2117d88e6b4b9f6,
     .minimum_zig_version = "0.16.0",
-    .dependencies = .{
-        .r4os_sdk = .{
-            .url = "https://github.com/R4OSDev/r4os-sdk/archive/09dfbac633e9132a2f85ae77536a7d66106266c3.tar.gz",
-            .hash = "r4os_sdk-0.64.242-NnPzAmrkGgJkR_UOsahhLRMDGzcKF_os0tGM1fjv5f_X",
-        },
-    },
+    .dependencies = .{},
     .paths = .{
         "LICENSE",
         "NOTICE",
